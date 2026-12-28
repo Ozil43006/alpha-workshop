@@ -8,7 +8,8 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Alpha Workshop">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
 <link rel="stylesheet" href="style.css">
 <title>Alpha Workshop</title>
 </head>
@@ -57,7 +58,7 @@
   <section class="panel" id="studio">
     <div class="section-head"><div><span class="eyebrow">02 / WORKSHOP</span><h2>Your model files</h2></div><span class="pill">LOCAL</span></div>
     <p class="muted">Import a 3D model you own or have permission to use. GLB and GLTF files are supported for file management. This demo does not upload files to a server.</p>
-    <label class="filepick" for="modelFile"><span class="plus">＋</span><b>Choose 3D model</b><small>Tap to select a .glb or .gltf file from Files</small></label>
+    <button class="filepick" id="uploadBtn" type="button"><span class="plus">＋</span><b>Upload 3D model</b><small>Tap to select a .glb or .gltf file</small></button>
     <input id="modelFile" type="file" accept=".glb,.gltf,model/gltf-binary,model/gltf+json" hidden>
     <div class="file-info" id="fileInfo">No model selected</div>
     <div class="toolbar"><button class="primary" id="exportBtn" disabled>Export selected file</button><button class="secondary" id="clearBtn" disabled>Clear</button></div>

@@ -3,6 +3,7 @@ let selectedFile=null, installPrompt=null, angle=0, objectUrl=null;
 function toast(msg){const t=$("toast");t.textContent=msg;t.classList.add("show");setTimeout(()=>t.classList.remove("show"),2600)}
 $("toStudio").addEventListener("click",()=>$("studio").scrollIntoView({behavior:"smooth"}));
 $("howBtn").addEventListener("click",()=>toast("Choose a model you own, preview the concept, then export your selected file."));
+$("uploadBtn").addEventListener("click",()=>{$("modelFile").click();});
 $("modelFile").addEventListener("change",e=>{
   const f=e.target.files&&e.target.files[0]; if(!f)return;
   const ext=f.name.toLowerCase().split(".").pop();
